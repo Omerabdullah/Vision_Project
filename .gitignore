@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+memory.json
+screenshots/
+photos/
+hand_landmarker.task
+*.part
+.venv/
+.venv-*/
+vision.log
+contacts.json
+contants.json

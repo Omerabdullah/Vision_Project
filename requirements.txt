@@ -1,0 +1,10 @@
+google-genai
+opencv-contrib-python==4.11.0.86
+numpy<2
+sounddevice
+SpeechRecognition
+edge-tts
+soundfile
+Pillow
+psutil
+mediapipe==0.10.21
